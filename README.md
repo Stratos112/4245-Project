@@ -9,7 +9,7 @@ Raw audio + transcript
         |
    Convert to MIDI tokens (pitch → notes, duration → note length)
         |
-   [ CS 542 ]  Classifier → emotion label (angry, happy, sad, neutral)
+   [ CS 542 ]  Classifier → emotion label (angry, happy, neutral, sad, surprise)
 ```
 
 See `plan.md` for strategy and TODOs.

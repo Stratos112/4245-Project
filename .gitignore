@@ -46,3 +46,6 @@ datasets/
 # Misc
 .DS_Store
 *.log
+
+# Archives
+*.zip
