@@ -35,6 +35,17 @@ This notebook requires the use of the TIMIT data set which is not included in th
 ```
 
 **CS 542**
+This notebook requires the Emotional Speech Dataset (ESD), which is not included in this repo. It is available on request from the National University of Singapore (see `542/docs/NUS Licence Agreement-ESD Database.pdf` and the [ESD page](https://hltsingapore.github.io/ESD/)). Only the English speakers (folders 0011-0020) are used. Place the speaker folders in the subfolder 'data' like:
+
+> 542  
+> |- data  
+>     |- Emotion Speech Dataset  
+>         |- 0011  
+>         |- ...  
+>         |- 0020  
+
+Each speaker folder holds a transcript `00XX.txt` and one sub-folder per emotion (Angry, Happy, Neutral, Sad, Surprise). Install the Python dependencies with `pip install -r requirements.txt`.
+
 ```bash
 # cd 542/
 # jupyter notebook emotion_classification.ipynb
