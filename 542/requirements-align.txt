@@ -1,0 +1,5 @@
+# Extra dependencies for section 3 (forced alignment), for the machine that runs the alignment cells.
+# Kept separate from requirements.txt: whisperx pins its own torch version, which would change the torch used for the classifier.
+# Montreal Forced Aligner is not on pip; it needs a conda-forge env, see the README.
+whisperx
+praatio

@@ -49,3 +49,5 @@ datasets/
 
 # Archives
 *.zip
+*.tar.bz2
+.venv-align/

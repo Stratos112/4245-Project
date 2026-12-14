@@ -9,3 +9,5 @@ pretty_midi
 torch
 tqdm
 jupyterlab
+torchaudio
+cmudict

@@ -51,6 +51,20 @@ Each speaker folder holds a transcript `00XX.txt` and one sub-folder per emotion
 # jupyter notebook emotion_classification.ipynb
 ```
 
+Section 3 (forced alignment) is meant to run on a separate machine with a GPU. Those cells write word boundaries to `542/data/alignments/` (gitignored) and have no output in the committed notebook; the cells after them read those CSVs back. On the alignment machine:
+
+```bash
+pip install -r requirements.txt -r requirements-align.txt          # WhisperX (needs a GPU for speed)
+
+# Montreal Forced Aligner is conda-forge only
+micromamba create -n mfa -c conda-forge montreal-forced-aligner
+micromamba activate mfa
+mfa model download acoustic english_us_arpa
+mfa model download dictionary english_us_arpa
+```
+
+Re-running the alignment cells is safe: a speaker whose CSV already exists is skipped, and files are written atomically.
+
 ---
 
 All Rights Reserved Sky Vercauteren November-December 2026
